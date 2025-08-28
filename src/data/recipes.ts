@@ -1,0 +1,985 @@
+import { Recipe } from '@/types/recipe';
+import pastaPrimavera from '@/assets/pasta-primavera.jpg';
+import mediterraneanSalad from '@/assets/mediterranean-salad.jpg';
+import mushroomRisotto from '@/assets/mushroom-risotto.jpg';
+import thaiCurry from '@/assets/thai-curry.jpg';
+import quinoaBowl from '@/assets/quinoa-bowl.jpg';
+
+export const recipes: Recipe[] = [
+  {
+    id: '1',
+    title: 'Mediterranean Pasta Primavera',
+    description: 'Fresh vegetables and herbs tossed with perfectly cooked pasta in a light olive oil dressing.',
+    image: pastaPrimavera,
+    ingredients: [
+      '400g pasta (penne or fusilli)',
+      '2 zucchini, sliced',
+      '1 red bell pepper, strips',
+      '1 yellow bell pepper, strips',
+      '200g cherry tomatoes, halved',
+      '3 cloves garlic, minced',
+      '1/4 cup olive oil',
+      '1/4 cup fresh basil, chopped',
+      '1/4 cup parmesan cheese',
+      'Salt and pepper to taste'
+    ],
+    instructions: [
+      'Cook pasta according to package directions until al dente.',
+      'Heat olive oil in a large pan over medium heat.',
+      'Sauté garlic for 1 minute until fragrant.',
+      'Add bell peppers and zucchini, cook for 5 minutes.',
+      'Add cherry tomatoes and cook for 2-3 minutes.',
+      'Drain pasta and add to the vegetable mixture.',
+      'Toss with fresh basil, parmesan, salt, and pepper.',
+      'Serve immediately while hot.'
+    ],
+    nutrition: {
+      calories: 420,
+      protein: 14,
+      carbs: 68,
+      fat: 12,
+      fiber: 6
+    },
+    difficulty: 'Easy',
+    cookingTime: 25,
+    servings: 4,
+    cuisine: 'Mediterranean',
+    dietary: ['Vegetarian'],
+    rating: 4.8,
+    tags: ['pasta', 'vegetables', 'quick', 'healthy']
+  },
+  {
+    id: '2',
+    title: 'Greek Mediterranean Salad',
+    description: 'A refreshing mix of crisp vegetables, olives, and feta cheese with a tangy dressing.',
+    image: mediterraneanSalad,
+    ingredients: [
+      '2 large cucumbers, diced',
+      '4 ripe tomatoes, chopped',
+      '1 red onion, thinly sliced',
+      '200g feta cheese, crumbled',
+      '1/2 cup kalamata olives',
+      '1/4 cup olive oil',
+      '2 tbsp red wine vinegar',
+      '1 tsp dried oregano',
+      '1/4 cup fresh parsley',
+      'Salt and pepper to taste'
+    ],
+    instructions: [
+      'Combine cucumbers, tomatoes, and red onion in a large bowl.',
+      'Add olives and crumbled feta cheese.',
+      'Whisk together olive oil, vinegar, oregano, salt, and pepper.',
+      'Pour dressing over salad and toss gently.',
+      'Garnish with fresh parsley.',
+      'Let sit for 15 minutes before serving to allow flavors to meld.',
+      'Serve chilled or at room temperature.'
+    ],
+    nutrition: {
+      calories: 280,
+      protein: 12,
+      carbs: 18,
+      fat: 20,
+      fiber: 4
+    },
+    difficulty: 'Easy',
+    cookingTime: 15,
+    servings: 4,
+    cuisine: 'Greek',
+    dietary: ['Vegetarian', 'Gluten-Free'],
+    rating: 4.6,
+    tags: ['salad', 'fresh', 'no-cook', 'healthy']
+  },
+  {
+    id: '3',
+    title: 'Creamy Mushroom Risotto',
+    description: 'Rich and creamy Arborio rice cooked with wild mushrooms and finished with parmesan.',
+    image: mushroomRisotto,
+    ingredients: [
+      '300g Arborio rice',
+      '500g mixed mushrooms, sliced',
+      '1.2L warm vegetable stock',
+      '1 onion, finely diced',
+      '3 cloves garlic, minced',
+      '150ml white wine',
+      '50g butter',
+      '100g parmesan cheese, grated',
+      '2 tbsp olive oil',
+      'Fresh thyme and parsley',
+      'Salt and pepper to taste'
+    ],
+    instructions: [
+      'Heat olive oil and half the butter in a large pan.',
+      'Sauté mushrooms until golden, set aside.',
+      'In the same pan, cook onion until translucent.',
+      'Add garlic and rice, stir for 2 minutes.',
+      'Pour in wine and stir until absorbed.',
+      'Add warm stock one ladle at a time, stirring constantly.',
+      'Continue for 18-20 minutes until rice is creamy.',
+      'Stir in mushrooms, remaining butter, and parmesan.',
+      'Season and garnish with fresh herbs.'
+    ],
+    nutrition: {
+      calories: 480,
+      protein: 16,
+      carbs: 72,
+      fat: 14,
+      fiber: 3
+    },
+    difficulty: 'Medium',
+    cookingTime: 35,
+    servings: 4,
+    cuisine: 'Italian',
+    dietary: ['Vegetarian'],
+    rating: 4.9,
+    tags: ['rice', 'mushrooms', 'creamy', 'comfort']
+  },
+  {
+    id: '4',
+    title: 'Thai Green Curry',
+    description: 'Aromatic Thai curry with vegetables and coconut milk, served with jasmine rice.',
+    image: thaiCurry,
+    ingredients: [
+      '400ml coconut milk',
+      '3 tbsp green curry paste',
+      '2 chicken breasts, sliced',
+      '1 eggplant, cubed',
+      '1 red bell pepper, strips',
+      '100g green beans, trimmed',
+      '2 tbsp fish sauce',
+      '1 tbsp brown sugar',
+      '4 kaffir lime leaves',
+      '1 Thai basil, leaves',
+      'Jasmine rice to serve'
+    ],
+    instructions: [
+      'Cook jasmine rice according to package instructions.',
+      'Heat thick coconut milk in a wok until oil separates.',
+      'Add curry paste and fry for 2 minutes.',
+      'Add chicken and cook until white.',
+      'Pour in remaining coconut milk and bring to simmer.',
+      'Add eggplant, bell pepper, and green beans.',
+      'Season with fish sauce and brown sugar.',
+      'Add lime leaves and simmer for 10 minutes.',
+      'Garnish with Thai basil and serve with rice.'
+    ],
+    nutrition: {
+      calories: 520,
+      protein: 28,
+      carbs: 35,
+      fat: 32,
+      fiber: 5
+    },
+    difficulty: 'Medium',
+    cookingTime: 30,
+    servings: 4,
+    cuisine: 'Thai',
+    dietary: ['Gluten-Free'],
+    rating: 4.7,
+    tags: ['curry', 'spicy', 'coconut', 'asian']
+  },
+  {
+    id: '5',
+    title: 'Quinoa Buddha Bowl',
+    description: 'Nutritious bowl with quinoa, roasted vegetables, and tahini dressing.',
+    image: quinoaBowl,
+    ingredients: [
+      '200g quinoa',
+      '2 sweet potatoes, cubed',
+      '200g broccoli florets',
+      '1 can chickpeas, drained',
+      '2 tbsp olive oil',
+      '100g baby spinach',
+      '1/4 cup pumpkin seeds',
+      '3 tbsp tahini',
+      '2 tbsp lemon juice',
+      '1 tbsp maple syrup',
+      '2 tbsp water'
+    ],
+    instructions: [
+      'Preheat oven to 200°C.',
+      'Cook quinoa according to package instructions.',
+      'Toss sweet potatoes and broccoli with olive oil.',
+      'Roast vegetables for 25 minutes.',
+      'Rinse and pan-fry chickpeas until crispy.',
+      'Whisk tahini, lemon juice, maple syrup, and water.',
+      'Assemble bowls with quinoa, vegetables, and spinach.',
+      'Top with chickpeas and pumpkin seeds.',
+      'Drizzle with tahini dressing.'
+    ],
+    nutrition: {
+      calories: 450,
+      protein: 18,
+      carbs: 58,
+      fat: 18,
+      fiber: 12
+    },
+    difficulty: 'Easy',
+    cookingTime: 35,
+    servings: 4,
+    cuisine: 'International',
+    dietary: ['Vegan', 'Gluten-Free'],
+    rating: 4.5,
+    tags: ['quinoa', 'bowl', 'healthy', 'plant-based']
+  },
+  {
+    id: '6',
+    title: 'Classic Margherita Pizza',
+    description: 'Authentic Italian pizza with fresh mozzarella, tomatoes, and basil on crispy thin crust.',
+    image: pastaPrimavera,
+    ingredients: [
+      '400g pizza dough',
+      '200ml tomato sauce',
+      '250g fresh mozzarella',
+      '2 ripe tomatoes, sliced',
+      '1/4 cup fresh basil leaves',
+      '2 tbsp olive oil',
+      '1 tsp salt',
+      '1/2 tsp black pepper',
+      'Flour for dusting'
+    ],
+    instructions: [
+      'Preheat oven to 250°C with pizza stone inside.',
+      'Roll out dough on floured surface to 30cm circle.',
+      'Spread tomato sauce evenly, leaving 2cm border.',
+      'Tear mozzarella and distribute over pizza.',
+      'Add tomato slices and season with salt and pepper.',
+      'Transfer to hot pizza stone and bake 8-10 minutes.',
+      'Remove when crust is golden and cheese bubbles.',
+      'Top with fresh basil and drizzle with olive oil.',
+      'Slice and serve immediately.'
+    ],
+    nutrition: {
+      calories: 320,
+      protein: 16,
+      carbs: 42,
+      fat: 12,
+      fiber: 3
+    },
+    difficulty: 'Medium',
+    cookingTime: 25,
+    servings: 4,
+    cuisine: 'Italian',
+    dietary: ['Vegetarian'],
+    rating: 4.9,
+    tags: ['pizza', 'italian', 'cheese', 'tomato']
+  },
+  {
+    id: '7',
+    title: 'Honey Garlic Salmon',
+    description: 'Flaky salmon glazed with sweet and savory honey garlic sauce, served with steamed vegetables.',
+    image: mediterraneanSalad,
+    ingredients: [
+      '4 salmon fillets (150g each)',
+      '3 tbsp honey',
+      '3 cloves garlic, minced',
+      '2 tbsp soy sauce',
+      '1 tbsp rice vinegar',
+      '1 tbsp olive oil',
+      '1 tsp ginger, grated',
+      '2 green onions, sliced',
+      '1 tsp sesame seeds',
+      'Salt and pepper to taste'
+    ],
+    instructions: [
+      'Season salmon fillets with salt and pepper.',
+      'Heat olive oil in a large pan over medium-high heat.',
+      'Cook salmon skin-side up for 4-5 minutes.',
+      'Flip and cook for another 3-4 minutes.',
+      'Meanwhile, whisk honey, garlic, soy sauce, vinegar, and ginger.',
+      'Remove salmon and add sauce to the pan.',
+      'Simmer sauce for 2 minutes until thickened.',
+      'Return salmon to pan and coat with glaze.',
+      'Garnish with green onions and sesame seeds.'
+    ],
+    nutrition: {
+      calories: 380,
+      protein: 35,
+      carbs: 18,
+      fat: 18,
+      fiber: 0
+    },
+    difficulty: 'Easy',
+    cookingTime: 20,
+    servings: 4,
+    cuisine: 'Asian',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.7,
+    tags: ['salmon', 'honey', 'garlic', 'healthy']
+  },
+  {
+    id: '8',
+    title: 'Mexican Chicken Tacos',
+    description: 'Juicy seasoned chicken in soft tortillas with fresh toppings and zesty lime crema.',
+    image: thaiCurry,
+    ingredients: [
+      '500g chicken thighs, boneless',
+      '8 soft tortillas',
+      '2 tsp chili powder',
+      '1 tsp cumin',
+      '1 tsp paprika',
+      '1 red onion, diced',
+      '2 tomatoes, diced',
+      '1 avocado, sliced',
+      '1/4 cup cilantro, chopped',
+      '1/4 cup sour cream',
+      '2 tbsp lime juice',
+      'Lime wedges for serving'
+    ],
+    instructions: [
+      'Season chicken with chili powder, cumin, and paprika.',
+      'Cook chicken in a hot pan for 6-8 minutes per side.',
+      'Rest for 5 minutes, then slice into strips.',
+      'Warm tortillas in a dry pan or microwave.',
+      'Mix sour cream with lime juice for crema.',
+      'Assemble tacos with chicken, onion, and tomatoes.',
+      'Top with avocado, cilantro, and lime crema.',
+      'Serve with lime wedges on the side.'
+    ],
+    nutrition: {
+      calories: 450,
+      protein: 28,
+      carbs: 32,
+      fat: 24,
+      fiber: 6
+    },
+    difficulty: 'Easy',
+    cookingTime: 25,
+    servings: 4,
+    cuisine: 'Mexican',
+    dietary: ['Gluten-Free'],
+    rating: 4.6,
+    tags: ['tacos', 'chicken', 'mexican', 'spicy']
+  },
+  {
+    id: '9',
+    title: 'Indian Butter Chicken',
+    description: 'Creamy tomato-based curry with tender chicken pieces, aromatic spices, and rich butter sauce.',
+    image: pastaPrimavera,
+    ingredients: [
+      '800g chicken breast, cubed',
+      '1 cup plain yogurt',
+      '2 tbsp garam masala',
+      '400ml coconut milk',
+      '400g canned tomatoes',
+      '1 large onion, diced',
+      '4 cloves garlic, minced',
+      '2 tbsp fresh ginger, grated',
+      '3 tbsp butter',
+      '2 tbsp tomato paste',
+      '1 tsp turmeric',
+      'Fresh cilantro for garnish',
+      'Basmati rice to serve'
+    ],
+    instructions: [
+      'Marinate chicken in yogurt and half the garam masala for 2 hours.',
+      'Cook basmati rice according to package instructions.',
+      'Sauté onion, garlic, and ginger until fragrant.',
+      'Add chicken and cook until browned.',
+      'Stir in tomato paste, remaining spices, and canned tomatoes.',
+      'Simmer for 15 minutes until chicken is tender.',
+      'Add coconut milk and butter, simmer 5 more minutes.',
+      'Garnish with cilantro and serve over rice.'
+    ],
+    nutrition: {
+      calories: 580,
+      protein: 42,
+      carbs: 28,
+      fat: 32,
+      fiber: 4
+    },
+    difficulty: 'Medium',
+    cookingTime: 45,
+    servings: 4,
+    cuisine: 'Indian',
+    dietary: ['Gluten-Free'],
+    rating: 4.8,
+    tags: ['curry', 'indian', 'spicy', 'creamy']
+  },
+  {
+    id: '10',
+    title: 'Chinese Kung Pao Chicken',
+    description: 'Spicy Sichuan dish with diced chicken, peanuts, vegetables, and chili peppers in savory sauce.',
+    image: mediterraneanSalad,
+    ingredients: [
+      '500g chicken breast, diced',
+      '1/2 cup roasted peanuts',
+      '2 bell peppers, diced',
+      '4 dried chilies',
+      '3 cloves garlic, minced',
+      '2 tbsp soy sauce',
+      '1 tbsp rice wine',
+      '2 tsp cornstarch',
+      '1 tbsp sesame oil',
+      '2 tbsp vegetable oil',
+      '2 green onions, sliced',
+      'Steamed rice to serve'
+    ],
+    instructions: [
+      'Marinate chicken with soy sauce, rice wine, and cornstarch.',
+      'Heat oil in a wok over high heat.',
+      'Stir-fry chicken until golden, remove and set aside.',
+      'Add dried chilies and garlic, stir-fry for 30 seconds.',
+      'Add bell peppers and cook for 2 minutes.',
+      'Return chicken to wok with peanuts.',
+      'Drizzle with sesame oil and toss to combine.',
+      'Garnish with green onions and serve with rice.'
+    ],
+    nutrition: {
+      calories: 420,
+      protein: 32,
+      carbs: 18,
+      fat: 26,
+      fiber: 3
+    },
+    difficulty: 'Medium',
+    cookingTime: 20,
+    servings: 4,
+    cuisine: 'Chinese',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.5,
+    tags: ['stir-fry', 'spicy', 'peanuts', 'quick']
+  },
+  {
+    id: '11',
+    title: 'French Ratatouille',
+    description: 'Traditional Provençal stewed vegetable dish with eggplant, zucchini, tomatoes, and herbs.',
+    image: mushroomRisotto,
+    ingredients: [
+      '1 large eggplant, cubed',
+      '2 zucchini, sliced',
+      '2 bell peppers, strips',
+      '4 ripe tomatoes, chopped',
+      '1 large onion, sliced',
+      '4 cloves garlic, minced',
+      '1/4 cup olive oil',
+      '2 tbsp fresh thyme',
+      '1/4 cup fresh basil',
+      '2 tbsp tomato paste',
+      'Salt and pepper to taste',
+      'Crusty bread to serve'
+    ],
+    instructions: [
+      'Salt eggplant cubes and let drain for 30 minutes.',
+      'Heat olive oil in a large pot over medium heat.',
+      'Sauté onion and garlic until translucent.',
+      'Add eggplant and cook for 5 minutes.',
+      'Add peppers, zucchini, and tomatoes.',
+      'Stir in tomato paste and thyme.',
+      'Simmer covered for 25 minutes, stirring occasionally.',
+      'Season and garnish with fresh basil before serving.'
+    ],
+    nutrition: {
+      calories: 180,
+      protein: 6,
+      carbs: 28,
+      fat: 8,
+      fiber: 12
+    },
+    difficulty: 'Easy',
+    cookingTime: 60,
+    servings: 6,
+    cuisine: 'French',
+    dietary: ['Vegetarian', 'Vegan', 'Gluten-Free'],
+    rating: 4.4,
+    tags: ['vegetables', 'healthy', 'traditional', 'rustic']
+  },
+  {
+    id: '12',
+    title: 'Japanese Chicken Teriyaki',
+    description: 'Glazed chicken thighs with sweet and savory teriyaki sauce, served with steamed vegetables.',
+    image: quinoaBowl,
+    ingredients: [
+      '6 chicken thighs, boneless',
+      '1/4 cup soy sauce',
+      '3 tbsp mirin',
+      '2 tbsp brown sugar',
+      '2 cloves garlic, minced',
+      '1 tbsp fresh ginger, grated',
+      '1 tbsp sesame oil',
+      '2 tsp cornstarch',
+      '2 tbsp water',
+      '2 green onions, sliced',
+      '1 tbsp sesame seeds',
+      'Steamed broccoli and rice'
+    ],
+    instructions: [
+      'Whisk together soy sauce, mirin, brown sugar, garlic, and ginger.',
+      'Heat sesame oil in a large pan over medium-high heat.',
+      'Cook chicken skin-side down for 6 minutes until crispy.',
+      'Flip and cook for another 4 minutes.',
+      'Add teriyaki sauce and simmer for 3 minutes.',
+      'Mix cornstarch with water and add to thicken sauce.',
+      'Cook until sauce glazes the chicken.',
+      'Garnish with green onions and sesame seeds.'
+    ],
+    nutrition: {
+      calories: 380,
+      protein: 28,
+      carbs: 22,
+      fat: 20,
+      fiber: 2
+    },
+    difficulty: 'Easy',
+    cookingTime: 25,
+    servings: 4,
+    cuisine: 'Japanese',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.7,
+    tags: ['teriyaki', 'chicken', 'glazed', 'asian']
+  },
+  {
+    id: '13',
+    title: 'Korean Bibimbap',
+    description: 'Mixed rice bowl with seasoned vegetables, marinated beef, and spicy gochujang sauce.',
+    image: thaiCurry,
+    ingredients: [
+      '2 cups cooked rice',
+      '300g beef sirloin, thinly sliced',
+      '2 carrots, julienned',
+      '200g spinach',
+      '200g bean sprouts',
+      '4 shiitake mushrooms, sliced',
+      '3 tbsp gochujang',
+      '2 tbsp sesame oil',
+      '2 tbsp soy sauce',
+      '1 tbsp rice vinegar',
+      '4 eggs',
+      '2 tbsp vegetable oil',
+      'Sesame seeds for garnish'
+    ],
+    instructions: [
+      'Marinate beef in soy sauce and sesame oil for 30 minutes.',
+      'Blanch spinach and bean sprouts separately, season with sesame oil.',
+      'Sauté carrots and mushrooms until tender.',
+      'Cook beef in a hot pan until browned.',
+      'Fry eggs sunny-side up.',
+      'Mix gochujang, sesame oil, and rice vinegar for sauce.',
+      'Arrange rice in bowls, top with vegetables and beef.',
+      'Top each bowl with fried egg and serve with sauce.'
+    ],
+    nutrition: {
+      calories: 520,
+      protein: 32,
+      carbs: 58,
+      fat: 18,
+      fiber: 6
+    },
+    difficulty: 'Medium',
+    cookingTime: 40,
+    servings: 4,
+    cuisine: 'Korean',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.6,
+    tags: ['rice bowl', 'beef', 'vegetables', 'spicy']
+  },
+  {
+    id: '14',
+    title: 'Spanish Paella Valenciana',
+    description: 'Traditional rice dish with chicken, rabbit, beans, and saffron from Valencia region.',
+    image: pastaPrimavera,
+    ingredients: [
+      '400g bomba rice',
+      '1 whole chicken, cut into pieces',
+      '500g rabbit, cut into pieces',
+      '200g green beans',
+      '200g lima beans',
+      '4 cups chicken stock',
+      '1/2 tsp saffron threads',
+      '4 ripe tomatoes, grated',
+      '1/4 cup olive oil',
+      '1 red pepper, strips',
+      '4 cloves garlic, minced',
+      'Fresh rosemary sprigs',
+      'Lemon wedges to serve'
+    ],
+    instructions: [
+      'Heat olive oil in a large paella pan over medium-high heat.',
+      'Season and brown chicken and rabbit pieces, remove and set aside.',
+      'Sauté garlic and grated tomatoes until thickened.',
+      'Add beans and cook for 5 minutes.',
+      'Return meat to pan and add hot stock with saffron.',
+      'Add rice, distributing evenly, do not stir.',
+      'Add red pepper strips and rosemary.',
+      'Simmer for 18-20 minutes until rice absorbs liquid.',
+      'Let rest for 5 minutes before serving with lemon.'
+    ],
+    nutrition: {
+      calories: 620,
+      protein: 45,
+      carbs: 68,
+      fat: 18,
+      fiber: 4
+    },
+    difficulty: 'Hard',
+    cookingTime: 75,
+    servings: 6,
+    cuisine: 'Spanish',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.9,
+    tags: ['paella', 'rice', 'saffron', 'traditional']
+  },
+  {
+    id: '15',
+    title: 'Brazilian Feijoada',
+    description: 'Rich black bean stew with various pork cuts, served with rice, greens, and orange slices.',
+    image: mediterraneanSalad,
+    ingredients: [
+      '500g black beans, soaked overnight',
+      '300g pork shoulder, cubed',
+      '200g chorizo, sliced',
+      '150g bacon, diced',
+      '1 large onion, diced',
+      '6 cloves garlic, minced',
+      '2 bay leaves',
+      '1 orange, zested and juiced',
+      '2 tbsp olive oil',
+      'Cooked rice to serve',
+      'Collard greens, sautéed',
+      'Orange slices for garnish'
+    ],
+    instructions: [
+      'Cook soaked beans with bay leaves for 1 hour until tender.',
+      'In a large pot, cook bacon until crispy.',
+      'Add pork shoulder and chorizo, brown on all sides.',
+      'Add onion and garlic, cook until softened.',
+      'Add cooked beans with their liquid.',
+      'Add orange zest and juice, simmer for 45 minutes.',
+      'Season with salt and pepper.',
+      'Serve over rice with sautéed greens and orange slices.'
+    ],
+    nutrition: {
+      calories: 680,
+      protein: 42,
+      carbs: 58,
+      fat: 28,
+      fiber: 18
+    },
+    difficulty: 'Medium',
+    cookingTime: 120,
+    servings: 6,
+    cuisine: 'Brazilian',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.5,
+    tags: ['beans', 'pork', 'stew', 'hearty']
+  },
+  {
+    id: '16',
+    title: 'Moroccan Chicken Tagine',
+    description: 'Aromatic slow-cooked chicken with apricots, almonds, and warm spices in traditional tagine.',
+    image: mushroomRisotto,
+    ingredients: [
+      '1.5kg chicken, cut into pieces',
+      '200g dried apricots',
+      '100g blanched almonds',
+      '2 onions, sliced',
+      '4 cloves garlic, minced',
+      '2 tsp ground cinnamon',
+      '1 tsp ground ginger',
+      '1 tsp turmeric',
+      '1/2 tsp saffron',
+      '400ml chicken stock',
+      '3 tbsp olive oil',
+      'Fresh cilantro and mint',
+      'Couscous to serve'
+    ],
+    instructions: [
+      'Heat olive oil in a tagine or heavy pot.',
+      'Brown chicken pieces on all sides, remove and set aside.',
+      'Sauté onions and garlic until golden.',
+      'Add spices and cook for 1 minute until fragrant.',
+      'Return chicken to pot with stock and apricots.',
+      'Cover and simmer for 45 minutes until tender.',
+      'Add almonds in the last 10 minutes.',
+      'Garnish with fresh herbs and serve with couscous.'
+    ],
+    nutrition: {
+      calories: 520,
+      protein: 38,
+      carbs: 32,
+      fat: 24,
+      fiber: 6
+    },
+    difficulty: 'Medium',
+    cookingTime: 75,
+    servings: 6,
+    cuisine: 'Moroccan',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.7,
+    tags: ['tagine', 'chicken', 'apricots', 'spices']
+  },
+  {
+    id: '17',
+    title: 'Turkish Döner Kebab',
+    description: 'Marinated lamb cooked on vertical rotisserie, served in pita with vegetables and sauce.',
+    image: quinoaBowl,
+    ingredients: [
+      '1kg leg of lamb, sliced thin',
+      '4 pita breads',
+      '2 tbsp olive oil',
+      '2 tbsp yogurt',
+      '4 cloves garlic, minced',
+      '2 tsp cumin',
+      '2 tsp paprika',
+      '1 cucumber, diced',
+      '2 tomatoes, diced',
+      '1 red onion, thinly sliced',
+      '1/2 cup tzatziki sauce',
+      'Fresh parsley',
+      'Sumac for garnish'
+    ],
+    instructions: [
+      'Marinate lamb with olive oil, yogurt, garlic, and spices for 4 hours.',
+      'Cook lamb in a hot grill pan in batches until charred.',
+      'Warm pita breads in a dry pan.',
+      'Slice open pita breads to create pockets.',
+      'Fill with cooked lamb, cucumber, tomatoes, and onion.',
+      'Drizzle with tzatziki sauce.',
+      'Garnish with parsley and a sprinkle of sumac.',
+      'Serve immediately while warm.'
+    ],
+    nutrition: {
+      calories: 480,
+      protein: 35,
+      carbs: 38,
+      fat: 22,
+      fiber: 4
+    },
+    difficulty: 'Medium',
+    cookingTime: 30,
+    servings: 4,
+    cuisine: 'Turkish',
+    dietary: ['Dairy-Free'],
+    rating: 4.6,
+    tags: ['kebab', 'lamb', 'pita', 'grilled']
+  },
+  {
+    id: '18',
+    title: 'Lebanese Hummus Bowl',
+    description: 'Creamy chickpea dip served with roasted vegetables, pita chips, and tahini drizzle.',
+    image: thaiCurry,
+    ingredients: [
+      '400g canned chickpeas',
+      '3 tbsp tahini',
+      '2 lemons, juiced',
+      '3 cloves garlic',
+      '1/4 cup olive oil',
+      '1 eggplant, cubed',
+      '2 zucchini, sliced',
+      '1 red pepper, strips',
+      '4 pita breads',
+      'Paprika for garnish',
+      'Pine nuts',
+      'Fresh parsley'
+    ],
+    instructions: [
+      'Roast vegetables with olive oil at 200°C for 25 minutes.',
+      'Blend chickpeas, tahini, lemon juice, and garlic until smooth.',
+      'Add water gradually to reach desired consistency.',
+      'Cut pita into triangles and bake until crispy.',
+      'Spread hummus in bowls, drizzle with olive oil.',
+      'Top with roasted vegetables and pine nuts.',
+      'Garnish with paprika and parsley.',
+      'Serve with warm pita chips.'
+    ],
+    nutrition: {
+      calories: 380,
+      protein: 16,
+      carbs: 48,
+      fat: 16,
+      fiber: 12
+    },
+    difficulty: 'Easy',
+    cookingTime: 35,
+    servings: 4,
+    cuisine: 'Lebanese',
+    dietary: ['Vegetarian', 'Vegan', 'Dairy-Free'],
+    rating: 4.4,
+    tags: ['hummus', 'chickpeas', 'healthy', 'middle-eastern']
+  },
+  {
+    id: '19',
+    title: 'Russian Beef Stroganoff',
+    description: 'Tender beef strips in rich sour cream sauce with mushrooms, served over egg noodles.',
+    image: pastaPrimavera,
+    ingredients: [
+      '600g beef sirloin, sliced thin',
+      '300g egg noodles',
+      '300g mushrooms, sliced',
+      '1 large onion, sliced',
+      '1 cup sour cream',
+      '2 tbsp flour',
+      '2 cups beef stock',
+      '3 tbsp butter',
+      '2 tbsp vegetable oil',
+      '2 tbsp Dijon mustard',
+      'Fresh dill for garnish',
+      'Salt and pepper to taste'
+    ],
+    instructions: [
+      'Cook egg noodles according to package directions.',
+      'Season beef with salt and pepper, dust with flour.',
+      'Heat oil in a large pan, sear beef quickly, remove.',
+      'Add butter, sauté onions and mushrooms until golden.',
+      'Add remaining flour, cook for 1 minute.',
+      'Gradually add stock, stirring until smooth.',
+      'Return beef to pan, simmer for 5 minutes.',
+      'Stir in sour cream and mustard, garnish with dill.'
+    ],
+    nutrition: {
+      calories: 580,
+      protein: 42,
+      carbs: 48,
+      fat: 24,
+      fiber: 3
+    },
+    difficulty: 'Medium',
+    cookingTime: 35,
+    servings: 4,
+    cuisine: 'Russian',
+    dietary: [],
+    rating: 4.5,
+    tags: ['beef', 'mushrooms', 'creamy', 'noodles']
+  },
+  {
+    id: '20',
+    title: 'Ethiopian Doro Wat',
+    description: 'Spicy chicken stew with berbere spice blend and hard-boiled eggs, served with injera bread.',
+    image: mediterraneanSalad,
+    ingredients: [
+      '1.5kg chicken, cut into pieces',
+      '6 hard-boiled eggs',
+      '3 tbsp berbere spice blend',
+      '2 large onions, diced',
+      '6 cloves garlic, minced',
+      '2 tbsp fresh ginger, grated',
+      '1/4 cup tomato paste',
+      '2 cups chicken stock',
+      '3 tbsp olive oil',
+      '2 tbsp honey',
+      'Injera bread to serve',
+      'Fresh cilantro for garnish'
+    ],
+    instructions: [
+      'Heat oil in a large pot, brown chicken pieces on all sides.',
+      'Remove chicken, sauté onions until golden and caramelized.',
+      'Add garlic, ginger, and berbere spice, cook for 2 minutes.',
+      'Stir in tomato paste and cook for 3 minutes.',
+      'Add stock gradually, whisking to prevent lumps.',
+      'Return chicken to pot, simmer covered for 45 minutes.',
+      'Add boiled eggs and honey in the last 10 minutes.',
+      'Garnish with cilantro and serve with injera bread.'
+    ],
+    nutrition: {
+      calories: 520,
+      protein: 48,
+      carbs: 24,
+      fat: 26,
+      fiber: 4
+    },
+    difficulty: 'Medium',
+    cookingTime: 75,
+    servings: 6,
+    cuisine: 'Ethiopian',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.6,
+    tags: ['spicy', 'chicken', 'eggs', 'traditional']
+  },
+  {
+    id: '21',
+    title: 'Vietnamese Pho Bo',
+    description: 'Aromatic beef noodle soup with rice noodles, herbs, and spices in rich bone broth.',
+    image: mushroomRisotto,
+    ingredients: [
+      '400g rice noodles',
+      '300g beef sirloin, thinly sliced',
+      '2L beef bone broth',
+      '1 onion, sliced',
+      '4cm ginger, sliced',
+      '4 star anise',
+      '1 cinnamon stick',
+      '1 tbsp fish sauce',
+      '1 tbsp sugar',
+      'Fresh herbs (basil, cilantro, mint)',
+      'Bean sprouts',
+      'Lime wedges',
+      'Chili slices'
+    ],
+    instructions: [
+      'Char onion and ginger over open flame until fragrant.',
+      'Simmer broth with charred vegetables and spices for 1 hour.',
+      'Strain broth and season with fish sauce and sugar.',
+      'Cook rice noodles according to package directions.',
+      'Arrange noodles in bowls, top with raw beef slices.',
+      'Pour boiling broth over beef to cook it.',
+      'Serve with fresh herbs, bean sprouts, lime, and chili.',
+      'Let diners customize with garnishes.'
+    ],
+    nutrition: {
+      calories: 420,
+      protein: 28,
+      carbs: 58,
+      fat: 8,
+      fiber: 3
+    },
+    difficulty: 'Hard',
+    cookingTime: 90,
+    servings: 4,
+    cuisine: 'Vietnamese',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.8,
+    tags: ['soup', 'noodles', 'beef', 'aromatic']
+  },
+  {
+    id: '22',
+    title: 'Peruvian Ceviche',
+    description: 'Fresh fish cured in citrus juices with onions, chili peppers, and cilantro.',
+    image: quinoaBowl,
+    ingredients: [
+      '500g white fish fillets, cubed',
+      '1 cup fresh lime juice',
+      '1 red onion, thinly sliced',
+      '2 aji amarillo peppers, minced',
+      '1/4 cup cilantro, chopped',
+      '2 sweet potatoes, boiled',
+      '200g corn kernels',
+      '1 avocado, sliced',
+      'Salt and pepper to taste',
+      'Lettuce leaves for serving',
+      'Cancha corn for garnish'
+    ],
+    instructions: [
+      'Cut fish into 1cm cubes, season with salt.',
+      'Cover fish with lime juice, let cure for 15 minutes.',
+      'Add sliced onion and aji peppers to fish.',
+      'Marinate for another 10 minutes until fish is opaque.',
+      'Drain excess lime juice, leaving just enough to coat.',
+      'Stir in cilantro and season with pepper.',
+      'Serve on lettuce leaves with sweet potato and corn.',
+      'Garnish with avocado slices and cancha corn.'
+    ],
+    nutrition: {
+      calories: 280,
+      protein: 32,
+      carbs: 28,
+      fat: 6,
+      fiber: 8
+    },
+    difficulty: 'Easy',
+    cookingTime: 30,
+    servings: 4,
+    cuisine: 'Peruvian',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    rating: 4.7,
+    tags: ['seafood', 'citrus', 'fresh', 'no-cook']
+  }
+];
+
+export const cuisines = [
+  'Italian', 'Mediterranean', 'Thai', 'Greek', 'International', 'Indian', 'Mexican', 'Japanese', 'French', 'American'
+];
+
+export const dietaryOptions = [
+  'Vegetarian', 'Vegan', 'Gluten-Free', 'Dairy-Free', 'Keto', 'Paleo'
+];
+
+export const difficultyLevels = ['Easy', 'Medium', 'Hard'];
